@@ -1,0 +1,52 @@
+12:03:50.587 [TestNG-tests-1] INFO  testCases.TC_AccountRigstraction - ***** Starting the TESTcase *******
+12:03:50.615 [TestNG-tests-1] INFO  testCases.TC_AccountRigstraction - Clicking on MyAccount
+12:03:52.747 [TestNG-tests-2] INFO  testCases.TC_AccountRigstraction - ***** Starting the TESTcase *******
+12:03:52.749 [TestNG-tests-2] INFO  testCases.TC_AccountRigstraction - Clicking on MyAccount
+12:03:53.938 [TestNG-tests-1] INFO  testCases.TC_AccountRigstraction - Clicking on Register Account
+12:03:56.040 [TestNG-tests-2] INFO  testCases.TC_AccountRigstraction - Clicking on Register Account
+12:03:57.381 [TestNG-tests-1] INFO  testCases.TC_AccountRigstraction - Providing the User details
+12:03:59.566 [TestNG-tests-2] INFO  testCases.TC_AccountRigstraction - Providing the User details
+12:04:00.955 [TestNG-tests-1] INFO  testCases.TC_AccountRigstraction - Clicking on ContinueButton
+12:04:03.075 [TestNG-tests-2] INFO  testCases.TC_AccountRigstraction - Clicking on ContinueButton
+12:04:04.084 [TestNG-tests-1] INFO  testCases.TC_AccountRigstraction - Checking the confirmation message
+12:04:04.132 [TestNG-tests-1] ERROR testCases.TC_AccountRigstraction - Test Failed
+12:04:04.132 [TestNG-tests-1] DEBUG testCases.TC_AccountRigstraction - Debug Logs
+12:04:07.316 [TestNG-tests-2] INFO  testCases.TC_AccountRigstraction - Checking the confirmation message
+12:04:07.346 [TestNG-tests-2] INFO  testCases.TC_AccountRigstraction - ***** Completed the TESTcase *******
+16:02:37.515 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+16:02:37.519 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+16:02:37.520 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+11:12:44.424 [main] INFO  testCases.TC_AccountRigstraction - ***** Starting the TESTcase *******
+11:12:44.444 [main] INFO  testCases.TC_AccountRigstraction - Clicking on MyAccount
+11:12:47.565 [main] INFO  testCases.TC_AccountRigstraction - Clicking on Register Account
+11:12:51.067 [main] INFO  testCases.TC_AccountRigstraction - Providing the User details
+11:12:54.505 [main] INFO  testCases.TC_AccountRigstraction - Clicking on ContinueButton
+11:12:57.576 [main] INFO  testCases.TC_AccountRigstraction - Checking the confirmation message
+11:12:57.608 [main] INFO  testCases.TC_AccountRigstraction - ***** Completed the TESTcase *******
+11:36:36.722 [main] INFO  testCases.TC_AccountRigstraction - ***** Starting the TESTcase *******
+11:36:36.749 [main] INFO  testCases.TC_AccountRigstraction - Clicking on MyAccount
+11:36:39.826 [main] INFO  testCases.TC_AccountRigstraction - Clicking on Register Account
+11:36:43.370 [main] INFO  testCases.TC_AccountRigstraction - Providing the User details
+11:36:47.029 [main] INFO  testCases.TC_AccountRigstraction - Clicking on ContinueButton
+11:36:50.812 [main] INFO  testCases.TC_AccountRigstraction - Checking the confirmation message
+11:36:50.844 [main] INFO  testCases.TC_AccountRigstraction - ***** Completed the TESTcase *******
+11:37:05.239 [main] INFO  testCases.TC_AccountRigstraction - ***** Starting the TESTcase *******
+11:37:05.255 [main] INFO  testCases.TC_AccountRigstraction - Clicking on MyAccount
+11:37:08.505 [main] INFO  testCases.TC_AccountRigstraction - Clicking on Register Account
+11:37:12.087 [main] INFO  testCases.TC_AccountRigstraction - Providing the User details
+11:37:15.720 [main] INFO  testCases.TC_AccountRigstraction - Clicking on ContinueButton
+11:37:18.791 [main] INFO  testCases.TC_AccountRigstraction - Checking the confirmation message
+11:37:18.823 [main] INFO  testCases.TC_AccountRigstraction - ***** Completed the TESTcase *******
+12:14:52.749 [main] INFO  testCases.TC_AccountRigstraction - ***** Starting the TESTcase *******
+12:14:52.775 [main] INFO  testCases.TC_AccountRigstraction - Clicking on MyAccount
+12:14:56.269 [main] INFO  testCases.TC_AccountRigstraction - Clicking on Register Account
+12:14:59.699 [main] INFO  testCases.TC_AccountRigstraction - Providing the User details
+12:15:03.664 [main] INFO  testCases.TC_AccountRigstraction - Clicking on ContinueButton
+12:15:10.240 [main] INFO  testCases.TC_AccountRigstraction - Checking the confirmation message
+12:15:10.301 [main] INFO  testCases.TC_AccountRigstraction - ***** Completed the TESTcase *******
+12:41:47.253 [main] INFO  testCases.TC_AccountRigstraction - ***** Starting the TESTcase *******
+12:41:47.274 [main] INFO  testCases.TC_AccountRigstraction - Clicking on MyAccount
+12:41:50.583 [main] INFO  testCases.TC_AccountRigstraction - Clicking on Register Account
+12:41:53.995 [main] INFO  testCases.TC_AccountRigstraction - Providing the User details
+12:41:57.746 [main] INFO  testCases.TC_AccountRigstraction - Clicking on ContinueButton
+12:42:01.421 [main] INFO  testCases.TC_AccountRigstraction - Checking the confirmation message
